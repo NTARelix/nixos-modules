@@ -1,5 +1,6 @@
 let
   modules = {
+    auth0-cli = import ./modules/auth0-cli.nix;
     azure-cli = import ./modules/azure-cli.nix;
     databricks-cli = import ./modules/databricks-cli.nix;
     editor = import ./modules/editor.nix;
