@@ -21,6 +21,7 @@ in
     unstablePkgs.herdr
     fzf
     jq
+    kitty.terminfo
     man-pages
     nodejs_24
     pandoc
