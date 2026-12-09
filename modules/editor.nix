@@ -5,17 +5,17 @@
 { pkgs, ... }:
 let
   apex-lsp-jar = pkgs.fetchurl {
-    url = "https://raw.githubusercontent.com/forcedotcom/salesforcedx-vscode/develop/packages/salesforcedx-vscode-apex/jars/apex-jorje-lsp.jar";
-    sha256 = "sha256-JUnD/zu6dUtc6eSUciSJRu6cKe9kt+zVEvpttuqsICc=";
+    url = "https://raw.githubusercontent.com/forcedotcom/salesforcedx-vscode/5a804a968fc7412186121d7edc1f4d4fd142569f/packages/salesforcedx-vscode-apex/jars/apex-jorje-lsp.jar";
+    sha256 = "sha256-RHf2xeTHm7f+E+d8vNd7JeDU9bcwp7QDaxAxwnQiHVU=";
   };
   tree-sitter-apex = pkgs.tree-sitter.buildGrammar {
     language = "apex";
-    version = "unstable-2026-07-06";
+    version = "unstable-2026-11-27";
     src = pkgs.fetchFromGitHub {
       owner = "aheber";
       repo = "tree-sitter-sfapex";
-      rev = "27a3091a1a444ce19d6099e00cd3788f019d0c2b";
-      hash = "sha256-Pg8zZmjGFcLftPNPiASt0uUxYG6CRcsB9qKhTMC5G7U=";
+      rev = "06b8d2dc9258066df4139592c876bf5c37ce9fe5";
+      hash = "sha256-36Qa5F/WDzu/hTx4k2jMOlWR2SSpiUD45RYHPHAA2dU=";
     };
     location = "apex";
   };
@@ -32,8 +32,8 @@ let
     src = pkgs.fetchFromGitHub {
       owner = "helix-editor";
       repo = "helix";
-      rev = "1cbad945984e8409d3872b070afbb25fda525a5f";
-      hash = "sha256-NDpCGVn6FYEnkgU6owOQV3OLYPd+NXu0iLN1+6Rwj78=";
+      rev = "ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4";
+      hash = "sha256-jdHB5/uvwrlDis0ER0b6EfqElXqwJUSOj9g1fdxUqGQ=";
     };
   });
   helix_custom = pkgs.symlinkJoin {
