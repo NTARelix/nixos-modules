@@ -1,8 +1,6 @@
-{ lib, pkgs, ... }:
+{ pkgs, ... }:
 let
-  unstable-pkgs = import (builtins.fetchTarball {
-    url = "https://github.com/NixOS/nixpkgs/archive/34ca302a9572963c02e385c056be37c85ff51b77.tar.gz";
-  }) { config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [ "claude-code" ]; };
+  unstable-pkgs = import ./unstable-pkgs.nix;
 in
 {
   environment.systemPackages = with pkgs; [
