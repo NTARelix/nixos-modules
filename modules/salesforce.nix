@@ -1,11 +1,11 @@
 { pkgs, ... }:
 let
-  sf-cli = pkgs.stdenv.mkDerivation {
+  sf-cli = pkgs.stdenv.mkDerivation rec {
     pname = "sf-cli";
-    version = "2.136.8";
+    version = "2.162.6";
     src = pkgs.fetchurl {
-      url = "https://github.com/salesforcecli/cli/releases/download/2.153.4/sf-v2.153.4-4238885-linux-x64.tar.gz";
-      hash = "sha256-Oiq6A+VvkvcQ8QLlJDIOSFei1EtME/hsdb46CQ0Htdc=";
+      url = "https://github.com/salesforcecli/cli/releases/download/${version}/sf-v${version}-3134e8f-linux-x64.tar.gz";
+      hash = "sha256-M/vYf4/MdpRSYPomrhh4spcKCxlm0y72+wx/3gw1ktk=";
     };
     installPhase = ''
       mkdir -p $out

@@ -2,16 +2,16 @@
 let
   playwright-cli = pkgs.buildNpmPackage rec {
     pname = "playwright-cli";
-    version = "0.1.19";
+    version = "0.1.25";
 
     src = pkgs.fetchFromGitHub {
       owner = "microsoft";
       repo = "playwright-cli";
       tag = "v${version}";
-      hash = "sha256-pbv51ybubbjoIpKg0k7lfXfZ9Z+qdZI2lRhQeI+/mFA=";
+      hash = "sha256-WCtATa/1WKl7XJxvgrbgslKdH0vh4Bf/p6VX3nGC9rQ=";
     };
 
-    npmDepsHash = "sha256-aY3i+sc2p8iQAEpfs+j/ifeBVmMpDDmwctEqOIDmCqI=";
+    npmDepsHash = "sha256-sewzAMYMgoJTIwK/Jlejhlxh3dyozlAzfD2czioCWAo=";
 
     dontNpmBuild = true;
 
