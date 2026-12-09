@@ -27,6 +27,7 @@ in
     pandoc
     ripgrep
     unzip
+    zellij
   ];
   environment.sessionVariables = {
     HERDR_CONFIG_PATH = "/etc/nixos-modules/modules/herdr/config.toml";

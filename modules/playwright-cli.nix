@@ -53,7 +53,8 @@ let
       ''
         wrapProgram $out/bin/playwright-cli \
           --suffix NIX_LD_LIBRARY_PATH : "${browserLibPath}" \
-          --suffix LD_LIBRARY_PATH : "${browserLibPath}"
+          --set LD_LIBRARY_PATH "${browserLibPath}"
+        sed -i "/^allowed-tools:/d" $out/lib/node_modules/@playwright/cli/node_modules/playwright-core/lib/tools/skills/playwright-cli/SKILL.md
       '';
 
     meta = {
